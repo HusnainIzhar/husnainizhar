@@ -1,4 +1,4 @@
-<img width="1584" height="396" alt="Husnain Izhar - Software Architect" src="https://raw.githubusercontent.com/HusnainIzhar/husnainizhar/main/cover.png" />
+<img width="1584" height="396" alt="Husnain Izhar - Software Architect" src="https://raw.githubusercontent.com/HusnainIzhar/husnainizhar/main/Husnain_Izhar_LinkedIn_Cover@2x.png" />
 
 # Husnain Izhar
 
