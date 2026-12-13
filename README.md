@@ -2,7 +2,11 @@
 
 # Husnain Izhar
 
-**Software Architect · Distributed systems, AI integration and cloud infrastructure**
+**Software Architect & AI Engineer · Distributed systems, AI integration and cloud infrastructure**
+
+I help founders and growing businesses remove operational bottlenecks with software and AI systems that hold up in production.
+
+[**Book a call →**](https://www.husnainizhar.com) · [See my work](https://www.husnainizhar.com)
 
 I design and ship production systems end to end: service boundaries, data models, messaging, AI pipelines, infrastructure and CI/CD. 5+ years building SaaS platforms, ERPs and AI products for startups and growing businesses. Before engineering I spent 8 years in banking operations, which is where I learned to care about correctness, auditability and systems that don't fail quietly.
 
@@ -67,4 +71,4 @@ I design and ship production systems end to end: service boundaries, data models
 
 ## 📫 Contact
 
-[husnainizhar.dev](https://husnainizhar.dev) · [LinkedIn](https://www.linkedin.com/in/husnainizhar/) · [husnainizhar@outlook.com](mailto:husnainizhar@outlook.com) · Pakistan, UTC+5
+[husnainizhar.com](https://www.husnainizhar.com) · [LinkedIn](https://www.linkedin.com/in/husnainizhar/) · [husnainizhar@outlook.com](mailto:husnainizhar@outlook.com) · Pakistan · Remote (UTC+5)
