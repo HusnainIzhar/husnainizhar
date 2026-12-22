@@ -1,62 +1,37 @@
-<img width="1584" height="396" alt="Husnain Izhar - Software Architect" src="https://raw.githubusercontent.com/HusnainIzhar/husnainizhar/main/Husnain_Izhar_GitHub_Cover.png" />
+<a href="https://www.husnainizhar.com"><img width="1584" alt="Husnain Izhar, Software Architect and AI Engineer. I design and ship production systems, from architecture to AI." src="https://raw.githubusercontent.com/HusnainIzhar/husnainizhar/main/Husnain_Izhar_GitHub_Cover.png" /></a>
 
 # Husnain Izhar
 
-**Software Architect & AI Engineer · Distributed systems, AI integration and cloud infrastructure**
-
 I help founders and growing businesses remove operational bottlenecks with software and AI systems that hold up in production.
 
-[**Book a call →**](https://www.husnainizhar.com) · [See my work](https://www.husnainizhar.com)
+Before engineering I spent 8 years in banking operations. That's where I learned to care about correctness, auditability and systems that don't fail quietly.
 
-I design and ship production systems end to end: service boundaries, data models, messaging, AI pipelines, infrastructure and CI/CD. 5+ years building SaaS platforms, ERPs and AI products for startups and growing businesses. Before engineering I spent 8 years in banking operations, which is where I learned to care about correctness, auditability and systems that don't fail quietly.
+[**Book a call →**](https://www.husnainizhar.com) · [LinkedIn](https://www.linkedin.com/in/husnainizhar/) · [Email](mailto:husnainizhar@outlook.com)
 
----
+<p>
+  <img width="415" src="./assets/proof-1.png" alt="1.5M+ requests in production. 15+ microservices in one ERP." />
+  <img width="415" src="./assets/proof-2.png" alt="+220% user engagement. 30% faster build and release." />
+</p>
 
-## 🏗️ Systems I've built
+## Systems I've built
 
-### Multi-tenant dealership ERP
-`NestJS` `GraphQL` `RabbitMQ` `PostgreSQL` `Redis` `Kubernetes` `Azure`
+<p>
+  <img width="415" src="./assets/system-erp.png" alt="Dealership ERP: an Apollo GraphQL gateway in front of inventory, bidding, contracts and payments services, connected by a RabbitMQ message bus. +220% user engagement after launch." />
+  <img width="415" src="./assets/system-voice-tutor.png" alt="AI voice tutor: student speech goes to an LLM, voice agents reply out loud, and a learner profile stays in sync. 10 learner archetypes classified." />
+</p>
+<p>
+  <img width="415" src="./assets/system-outreach.png" alt="B2B outreach SaaS: campaigns become idempotent jobs, sent at jittered times under a per-tenant rate limit, with CRM sync and one unified inbox." />
+  <img width="415" src="./assets/system-infrastructure.png" alt="Infrastructure: Git push to GitHub Actions to Docker image, then environment-based deploys to AWS (with Terraform), Azure and GCP. 30% faster build and release." />
+</p>
 
-- 15+ microservices (inventory, bidding, contracts, payments) behind an Apollo GraphQL gateway
-- Async inter-service communication over RabbitMQ
-- Real-time bidding and notifications via GraphQL subscriptions on Redis pub/sub
-- Multi-cloud object storage, PDF invoicing, payment flows
-- **+220% user engagement** after launch
-
-### Real-time AI voice tutor
-`Next.js` `OpenAI Realtime API` `ElevenLabs` `WebSockets` `DynamoDB` `AWS`
-
-- Low-latency voice loop over WebSockets with voice activity detection
-- Multiple voice agents coordinated in one session
-- Learner profiling pipeline that classifies students into 10 learner archetypes
-- Redis-backed cross-device session sync, resumable S3 uploads
-
-### Multi-tenant B2B outreach platform
-`Next.js` `Prisma` `PostgreSQL` `BullMQ` `QStash`
-
-- Campaign scheduling with idempotent jobs and jittered timing to stay under platform throttling limits
-- Per-tenant rate limiting and a unified inbox across accounts
-- External CRM sync
-
-### Infrastructure & delivery
-`Terraform` `Docker` `GitHub Actions` `AWS` `Azure` `GCP`
-
-- Multi-cloud deployments with environment-based pipelines; **30% faster build and release**
-- Terraform-provisioned AWS environments
-- Broke a monolithic backend into modular REST services for high-traffic AI generation workloads
-- Redis caching layer to cut API response times; systems serving **1.5M+ requests in production**
+- **Multi-tenant dealership ERP:** real-time bidding and notifications over GraphQL subscriptions, async messaging between services, PDF invoicing and payments.<br>`NestJS` `GraphQL` `RabbitMQ` `PostgreSQL` `Redis` `Kubernetes` `Azure`
+- **Real-time AI voice tutor:** low-latency voice loop with voice activity detection, several voice agents in one session, cross-device sync and resumable uploads.<br>`Next.js` `OpenAI Realtime API` `ElevenLabs` `WebSockets` `DynamoDB` `AWS`
+- **Multi-tenant B2B outreach platform:** idempotent campaign scheduling, per-tenant rate limiting, a unified inbox and CRM sync.<br>`Next.js` `Prisma` `PostgreSQL` `BullMQ` `QStash`
+- **Infrastructure and delivery:** multi-cloud pipelines, Redis caching, and a monolith split into modular REST services for high-traffic AI workloads.<br>`Terraform` `Docker` `GitHub Actions` `AWS` `Azure` `GCP`
 
 > Most of this is client work in private repositories. Pinned repos below are public projects and experiments.
 
----
-
-## ⚙️ Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,tailwind,nodejs,nestjs,graphql,rabbitmq,postgres,mongodb&perline=11" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=redis,supabase,dynamodb,aws,gcp,azure,cloudflare,docker,kubernetes,terraform,githubactions&perline=11" />
-</p>
+## Stack
 
 | Area | Tools |
 |---|---|
@@ -67,8 +42,6 @@ I design and ship production systems end to end: service boundaries, data models
 | Infra | Docker, Kubernetes, Terraform, GitHub Actions, AWS, GCP, Azure, Cloudflare Workers |
 | Testing | Jest, Playwright (unit, integration, E2E) |
 
----
-
-## 📫 Contact
+## Contact
 
 [husnainizhar.com](https://www.husnainizhar.com) · [LinkedIn](https://www.linkedin.com/in/husnainizhar/) · [husnainizhar@outlook.com](mailto:husnainizhar@outlook.com) · Pakistan · Remote (UTC+5)
